@@ -1,0 +1,161 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "DeleteLoanRatesTestData.xaml",
+      "uniqueId": "a7c96290-8456-4b06-bdff-f4f160f64638",
+      "type": "process",
+      "output": {
+        "type": "object",
+        "properties": {
+          "deletedRecords": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          }
+        }
+      }
+    },
+    {
+      "filePath": "GenerateLoanRatesTestData.xaml",
+      "uniqueId": "5189052c-283f-4360-a7b1-fbc3ff3aa149",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "numOfRecords": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "email": {
+            "type": "string"
+          },
+          "lastname": {
+            "type": "string"
+          },
+          "firstname": {
+            "type": "string"
+          },
+          "maxAmount": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "maxIncome": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "maxAge": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "maxTerm": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "minTerm": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "minAge": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "minIncome": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "minAmount": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "numOfGeneratedRecords": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "errorMessage": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "filePath": "GetRndTermsByMinMax.cs",
+      "uniqueId": "77f7d328-89f0-4057-8a7a-9d206ccee576",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "minTerm": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "maxTerm": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          }
+        },
+        "required": [
+          "minTerm",
+          "maxTerm"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "Output": {
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          }
+        }
+      }
+    },
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "0c71dcc6-2c6a-402d-9d61-93947ce129c4",
+      "type": "process"
+    },
+    {
+      "filePath": "QueryLoanRatesTestData.xaml",
+      "uniqueId": "c5ddc433-815c-4935-bcd8-ac9a1b717d8d",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "queryPrompt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "queryPrompt"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "returnedRecordsJson": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

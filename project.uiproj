@@ -1,0 +1,6 @@
+{
+  "Name": "UiBankTestData",
+  "ProjectType": "Process",
+  "Description": "Manage Test Data for UiBank",
+  "MainFile": "Main.xaml"
+}

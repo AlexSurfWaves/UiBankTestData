@@ -1,0 +1,33 @@
+{
+  "DisplayName": "QueryLoanRatesTestData",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "queryPrompt",
+      "DisplayName": "queryPrompt",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "mostrami i record con termini di restituzione del prestito pari a 3 anni",
+      "Widget": null,
+      "IsRequired": true,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "returnedRecordsJson",
+      "DisplayName": "returnedRecordsJson",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

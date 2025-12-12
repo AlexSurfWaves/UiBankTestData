@@ -1,0 +1,396 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="QueryLoanRatesTestData" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C57BCFE3BCD_v2_sub_generateChatCompletion_Create.Bundle;assembly=C57BCFE3BCD_v2_sub_g.47jJx3DVfaE1uoo7445Wa0Y2" xmlns:uiascb1="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C0903A80DA2_LoanRatesTestData.Bundle;assembly=C0903A80DA2_LoanRate.2gJNs2jRzUO1dL7YNbzxaf3" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="queryPrompt" Type="InArgument(x:String)">
+      <x:Property.Attributes>
+        <RequiredArgumentAttribute />
+      </x:Property.Attributes>
+    </x:Property>
+    <x:Property Name="returnedRecordsJson" Type="OutArgument(x:String)" />
+  </x:Members>
+  <this:QueryLoanRatesTestData.queryPrompt>
+    <InArgument x:TypeArguments="x:String">
+      <Literal x:TypeArguments="x:String" Value="" />
+    </InArgument>
+  </this:QueryLoanRatesTestData.queryPrompt>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>QueryLoanRatesTestData_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.IntegrationService.Activities.SWEntities.C0903A80DA2_LoanRatesTestData.Bundle</x:String>
+      <x:String>UiPath.DataService.Activities</x:String>
+      <x:String>UiPath.DataService.Definition</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiBankTestData</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Core</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>C57BCFE3BCD_v2_sub_g.47jJx3DVfaE1uoo7445Wa0Y2</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Definition</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>DataService.UiBankTestData</AssemblyReference>
+      <AssemblyReference>UiBankTestData.Core</AssemblyReference>
+      <AssemblyReference>C0903A80DA2_LoanRate.2gJNs2jRzUO1dL7YNbzxaf3</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="QueryLoanRatesTestData" sap:VirtualizedContainerService.HintSize="909,630.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="loanRatesTestDataTableSchema" />
+      <Variable x:TypeArguments="x:String" Name="ceqlQueryFromGenAI" />
+      <Variable x:TypeArguments="uiascb1:LoanRatesTestData[]" Name="queriedRecords" />
+      <Variable x:TypeArguments="x:String" Name="assetPromptQuery" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Assign sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[loanRatesTestDataTableSchema]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String" xml:space="preserve">["[
+  {
+    ""name"": ""Email"",
+    ""sqlType"": {
+      ""name"": ""NVARCHAR"",
+      ""lengthLimit"": 100
+    }
+  },
+  {
+    ""name"": ""Amount"",
+    ""sqlType"": {
+      ""name"": ""Decimal"",
+      ""lengthLimit"": 1000,
+      ""maxValue"": 1000000000000,
+      ""minValue"": 1,
+      ""decimalPrecision"": 0
+    }
+  },
+  {
+    ""name"": ""Term"",
+    ""sqlType"": {
+      ""name"": ""Decimal"",
+      ""lengthLimit"": 1000,
+      ""maxValue"": 10,
+      ""minValue"": 1,
+      ""decimalPrecision"": 0
+    }
+  },
+  {
+    ""name"": ""Income"",
+    ""sqlType"": {
+      ""name"": ""Decimal"",
+      ""lengthLimit"": 1000,
+      ""maxValue"": 99999999,
+      ""minValue"": 0,
+      ""decimalPrecision"": 0
+    }
+  },
+  {
+    ""name"": ""Age"",
+    ""sqlType"": {
+      ""name"": ""Decimal"",
+      ""lengthLimit"": 1000,
+      ""maxValue"": 120,
+      ""minValue"": 0,
+      ""decimalPrecision"": 0
+    }
+  },
+  {
+    ""name"": ""ExpectedRate"",
+    ""sqlType"": {
+      ""name"": ""Decimal"",
+      ""lengthLimit"": 1000,
+      ""maxValue"": 100,
+      ""minValue"": -1,
+      ""decimalPrecision"": 0
+    }
+  },
+  {
+    ""name"": ""CreateTime"",
+    ""sqlType"": {
+      ""name"": ""String"",
+      ""format"": ""YYYY-mm-DDTHH:mm:sssZ"",
+      ""decimalPrecision"": 0
+    }
+  }
+]"]</InArgument>
+      </Assign.Value>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </Assign>
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="promptQueryUiBankTestDataEntity" CacheStrategy="None" DisplayName="Get Asset" FolderPath="ItalyTeam" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+      <ui:GetRobotAsset.Value>
+        <OutArgument x:TypeArguments="x:String">[assetPromptQuery]</OutArgument>
+      </ui:GetRobotAsset.Value>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:GetRobotAsset>
+    <isactr:ConnectorActivity Configuration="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" ConnectionId="38dcf0af-7f0c-48dc-b76e-4d57bcfe3bcd" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+      <isactr:ConnectorActivity.FieldObjects>
+        <isactr:FieldObject Name="modelName" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">gpt-5-nano-2025-08-07</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="prompt" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">[assetPromptQuery.Replace("&lt;loanRatesTestDataTableSchema&gt;",loanRatesTestDataTableSchema).Replace("&lt;queryPrompt&gt;",queryPrompt)]</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+        <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+        <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+        <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+        <isactr:FieldObject Name="topK" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int32">40</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">None</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="_file" Type="FieldArgument" />
+        <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+        <isactr:FieldObject Name="topP" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">0.8</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+        <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+        <isactr:FieldObject Name="top_p" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="instruction" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">You are an expert of CQL syntax. Given a prompt and a table schema you have to build a WHERE clause that will be used to query the table</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int64" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="temperature" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Double">0</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int64">0</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="n" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int64">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="_stop" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_text" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String">[ceqlQueryFromGenAI]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+      </isactr:ConnectorActivity.FieldObjects>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </isactr:ConnectorActivity>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[ceqlQueryFromGenAI]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+    <isactr:ConnectorActivity Configuration="H4sIAAAAAAAACsVW3W7bNhR+FUJXCeBolrNibYBcxE6yuPMSN3ZaDGsxUNKxxZoiVf44UYwAfYzt9fokO6SkWIlcbMOGFbmIxfPD833nOyQ3wTkDnuqRFIYyASo42gQzoCrJaMyhMgZHv37oBRdU3wi2YJDOywJw0SgLvWAsCmse/TbBJc0hOAq0ocoEveCU6YLTsl6drVjhFkEnihWGSYGLF8ALTUppiUYzMRmQBVPakPeBeB8QBYlUqQ4xzm3scysmllUetsQUm2AqNavTzdBfpFSVwUOvQjeRCa2NbyygoRdciREVa7pFoX8Gk8l0ShVWahwPzvDQewTEUlc1iLTe+ikuqQw5aZufIHRm3QAhTBDauBJcAUViqiElUtTgsWaiC0g8287/y+ff/RbD8svnP0ihZAHKlCGZZ0zX/lLwkmhbFH6voZQcqCBryi1osjd3KMk55Rr2XRiQFBbUclN5EEzjXFokx1WG/5llj8X/3knxsCR+rw7DDpFARyIXLQ6dpm6pMMRIol28ApQOrJHUphmxZ7EOzqh2rjEQ7T7xizp+WFrnw0645Bo4JAaTnAnDTEkMMkaoSIkASH2GjK6hcnV5Elowg2nuPT/fWsic5aw7mXPZHcxZLUHtoeT0juU2J8LmMUoWiW443LIqrfEdkAj3cXA9v41mtxKtpblQMieRIy3q9/tf0SaavjVtcFdQoTHLBJHyDn9njZnwxv6Ey70r/4vyffKU1hQKk1VscupE1bBaCXHLrSeqkp9aswTq6f8bxB62uGPCwBLhtcj7T2m6zUB1h/dds9oZ2tHZmwkichcOQYoVaEfijl7/2xLxBruyZudd9ZqZ3yaSimvkX89Bm1NqaAfDTo8neLZV37ApNVk4dmQrX/GsbtpJYtgapQo6nL3z54f7Oeq/6h+evOyfngy6lYRDK1IOYceAtzLZFRkOlq8v9eDj9f3NVZROfvjlMr6/o4vDHnkLytF7HIV994fhOGZWwbEAaxTlPTK1MWfJT1DO5QrEsbDcafkaPqGkTHC0cDeI+9aFFBoa0p83p2IaA8caya2O7G1/8KHRJGiZHj6gENsvjJHMC0yIz5DtWwOfFSKBx95iGzdBDQq39bBwV3zNCDyhpUIcuGwZ5skO6n8pMlePELrW/Sjrxv0I+AZiidMVTlUDZ8IQO1bnEOIxDmkTVUvDa7G5Da7r+d27hNt9VwxNMkBy5MoWb/1ouqKv4o9YYRWPShynX1NYpcGR5DYXTrXBGM/Wcg407yqFHJDvuklQ+TM/RedS5dQ8zxhs+g8dsf/jTRCn1UbmrV5WwIdK3iLdYwO5A47rU8VyPJ6xNxWe1FU4pcmKLqHdy8Eg7B/EgAMw6A9eRFH0Kozaza1L9TWd07hq26O1nen7wzA6PLg4n0UvB2EUvnDt9fz/9YS3+7Tb4blO8KVsTFEdQk5RZ3NccscBfuwkbkLF0iJ2d8m4kw8f2kMFdIUdG2Voc4Kp526sry2qLIcRZyDMjfZh1XDM4c4MuUxW/r3+8Ccm2nKZ2gsAAA==" ConnectionId="4924573d-94b7-4d8e-a239-dd0903a80da2" DisplayName="Query Entity Records (New)" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="ConnectorActivity_2" UiPathActivityTypeId="cd178e84-c8b5-3955-a5ac-f4da3e19f55c">
+      <isactr:ConnectorActivity.FieldObjects>
+        <isactr:FieldObject Name="Jit_LoanRatesTestData" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <OutArgument x:TypeArguments="uiascb1:LoanRatesTestData[]">[queriedRecords]</OutArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="start" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="idDescending" Type="FieldArgument" />
+        <isactr:FieldObject Name="fieldName" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="limit" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String" />
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="_where" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:String">[ceqlQueryFromGenAI.Replace("WHERE","")]</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+        <isactr:FieldObject Name="expansionLevel" Type="FieldArgument">
+          <isactr:FieldObject.Value>
+            <InArgument x:TypeArguments="x:Int32">1</InArgument>
+          </isactr:FieldObject.Value>
+        </isactr:FieldObject>
+      </isactr:ConnectorActivity.FieldObjects>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </isactr:ConnectorActivity>
+    <Assign sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="Assign_2">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[returnedRecordsJson]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">[String.Join(",",queriedRecords.Select(Function(x) JsonConvert.SerializeObject(x)))]</InArgument>
+      </Assign.Value>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </Assign>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[returnedRecordsJson]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+  </Sequence>
+</Activity>

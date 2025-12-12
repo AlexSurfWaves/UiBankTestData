@@ -1,0 +1,91 @@
+{
+  "name": "UiBankTestData",
+  "projectId": "5d3d9f24-97b6-45e3-8ce6-0aead55b4fd5",
+  "description": "Manage Test Data for UiBank",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Database.Activities": "[2.0.0]",
+    "UiPath.DataService.Activities": "[25.9.3]",
+    "UiPath.IntegrationService.Activities": "[1.22.0-beta.20251126.3]",
+    "UiPath.System.Activities": "[25.10.3]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.WebAPI.Activities": "[2.3.2]"
+  },
+  "webServices": [],
+  "entitiesStores": [
+    {
+      "serviceDocument": ".entities/EntitiesStore.json",
+      "namespace": "UiBankTestData"
+    }
+  ],
+  "schemaVersion": "4.0",
+  "studioVersion": "25.10.1.0",
+  "projectVersion": "1.0.12",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": false,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "0c71dcc6-2c6a-402d-9d61-93947ce129c4",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "DeleteLoanRatesTestData.xaml",
+      "uniqueId": "a7c96290-8456-4b06-bdff-f4f160f64638",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "GenerateLoanRatesTestData.xaml",
+      "uniqueId": "5189052c-283f-4360-a7b1-fbc3ff3aa149",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "QueryLoanRatesTestData.xaml",
+      "uniqueId": "c5ddc433-815c-4935-bcd8-ac9a1b717d8d",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "GetRndTermsByMinMax.cs",
+      "uniqueId": "77f7d328-89f0-4057-8a7a-9d206ccee576",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Portable"
+}
